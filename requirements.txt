@@ -1,0 +1,10 @@
+langdetect
+matplotlib
+numpy
+openpyxl
+pandas
+plotly
+python-dateutil
+scikit-learn
+seaborn
+statsmodels
